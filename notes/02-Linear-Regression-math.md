@@ -204,3 +204,11 @@ This completes the manual calculation of the regression line and its sum of squa
 - How does Ordinary Least Squares obtain the slope and intercept?
 - How does Gradient Descent decide which direction to update the parameters?
 - What happens when the data does not follow a linear relationship?
+
+
+## Practical Implementation
+
+The mathematical concepts discussed in this lesson
+were implemented using Python and NumPy.
+
+[View Linear Regression Implementation](../implementations/linear-regression/linear_regression_numpy.py)
